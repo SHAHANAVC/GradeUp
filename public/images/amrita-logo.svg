@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" fill="none">
+  <rect width="180" height="48" rx="10" fill="#FDF2F8" stroke="#FBCFE8"/>
+  <circle cx="24" cy="24" r="13" fill="#9D174D"/>
+  <text x="24" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">AMR</text>
+  <text x="45" y="21" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#111827">Amrita Vishwa</text>
+  <text x="45" y="34" font-family="Arial, sans-serif" font-size="10" font-weight="600" fill="#9D174D">Vidyapeetham</text>
+</svg>

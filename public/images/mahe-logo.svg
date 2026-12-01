@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 48" fill="none">
+  <rect width="160" height="48" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <circle cx="24" cy="24" r="13" fill="#0F172A"/>
+  <text x="24" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="700" fill="#FFFFFF">MAHE</text>
+  <text x="46" y="21" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A">Manipal Academy of</text>
+  <text x="46" y="34" font-family="Arial, sans-serif" font-size="10" font-weight="600" fill="#475569">Higher Education</text>
+</svg>
