@@ -25,6 +25,27 @@ const UNIVERSITY_COST_NUM: Record<string, number> = {
   yenepoya: 89500,
 };
 
+const MORE_ACADEMIC_PARTNERS = [
+  "IGNOU",
+  "Manipal Academy of Higher Education (MAHE)",
+  "Jain University",
+  "SRM University",
+  "Jamia Hamdard",
+  "Jamia Millia Islamia",
+  "Rabindranath Tagore University",
+  "Subharti University",
+  "Mangalayatan University",
+  "Mizoram University",
+  "Srinivas University",
+  "NIOS",
+  "BOSSE (Board of Open Schooling & Skill Education)",
+  "Andhra University",
+  "Shobhit University",
+  "MATS University",
+  "NIILM University",
+  "Sikkim University",
+];
+
 export function FeaturedUniversities() {
   const [filter, setFilter] = useState<BudgetFilter>("all");
   const [modalUni, setModalUni] = useState<string | null>(null);
@@ -159,6 +180,25 @@ export function FeaturedUniversities() {
             </HoverLift>
           ))}
         </div>
+
+        {/* Additional Academic Partners Network (from Brochure) */}
+        <Reveal delay={0.1}>
+          <div className="mt-12 rounded-2xl bg-white border border-cream-200 p-6 sm:p-7 shadow-xs">
+            <h3 className="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-3">
+              More Academic Partners in Our 30+ University &amp; Board Network
+            </h3>
+            <div className="flex flex-wrap gap-2">
+              {MORE_ACADEMIC_PARTNERS.map((partner) => (
+                <span
+                  key={partner}
+                  className="rounded-full bg-cream-50 border border-cream-200 px-3.5 py-1.5 text-xs font-medium text-slate-700"
+                >
+                  {partner}
+                </span>
+              ))}
+            </div>
+          </div>
+        </Reveal>
       </div>
 
       <EnquiryModal

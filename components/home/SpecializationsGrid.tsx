@@ -80,6 +80,7 @@ const TABS = [
   { id: "mba", label: "Online MBA (4 Tracks)" },
   { id: "ug", label: "Undergraduate (UG)" },
   { id: "pg", label: "Other Postgraduate (PG)" },
+  { id: "school", label: "SSLC & HSE" },
 ] as const;
 
 type TabId = (typeof TABS)[number]["id"];
@@ -142,6 +143,47 @@ export function SpecializationsGrid() {
                 );
               })}
             </div>
+          </div>
+
+          {/* At-a-Glance Programs We Offer Summary Strip */}
+          <div className="mb-8 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                title: "SSLC & HSE",
+                items: "State and Board Syllabus (NIOS & BOSSE)",
+                tab: "school" as TabId,
+              },
+              {
+                title: "Undergraduate (UG)",
+                items: "BBA | B.Com | BCA | BA",
+                tab: "ug" as TabId,
+              },
+              {
+                title: "Postgraduate (PG)",
+                items: "MBA | M.Com | MCA | MA",
+                tab: "pg" as TabId,
+              },
+              {
+                title: "Specialisations Include",
+                items:
+                  "Marketing | Finance | HR | IT | Logistics | Data | Journalism | Business",
+                tab: "mba" as TabId,
+              },
+            ].map((card) => (
+              <button
+                key={card.title}
+                type="button"
+                onClick={() => setActiveTab(card.tab)}
+                className="text-left rounded-2xl bg-white border border-cream-200 p-4 shadow-xs hover:border-accent-500/60 hover:shadow-md transition-all cursor-pointer"
+              >
+                <div className="inline-block rounded-md bg-accent-50 px-2.5 py-0.5 text-[11px] font-bold text-accent-600 mb-1.5">
+                  {card.title}
+                </div>
+                <div className="text-xs sm:text-sm font-semibold text-navy-900 leading-snug">
+                  {card.items}
+                </div>
+              </button>
+            ))}
           </div>
         </Reveal>
 
@@ -271,6 +313,61 @@ export function SpecializationsGrid() {
                       className="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-accent-600 hover:underline"
                     >
                       Check Eligibility &amp; Fees
+                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </Link>
+                  </div>
+                </HoverLift>
+              ))}
+            </motion.div>
+          )}
+
+          {activeTab === "school" && (
+            <motion.div
+              key="school"
+              initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={prefersReducedMotion ? undefined : { opacity: 0, y: -10 }}
+              transition={{ duration: 0.22 }}
+              className="grid grid-cols-1 gap-5 md:grid-cols-2"
+            >
+              {[
+                {
+                  code: "SSLC & HSE (State & Board Syllabus)",
+                  tag: "Secondary & Senior Secondary",
+                  description:
+                    "Recognised open schooling pathways through boards such as NIOS and BOSSE (Board of Open Schooling & Skill Education) for flexible completion.",
+                },
+                {
+                  code: "Bridge to Undergraduate Degrees",
+                  tag: "Pathway to BBA / B.Com / BCA / BA",
+                  description:
+                    "Guided counselling from State/Board HSE completion directly into UGC-entitled online undergraduate programmes.",
+                },
+              ].map((prog) => (
+                <HoverLift key={prog.code} className="h-full">
+                  <div className="h-full rounded-2xl bg-white border border-cream-200 p-6 shadow-xs flex flex-col justify-between">
+                    <div>
+                      <div className="flex items-center justify-between gap-2 mb-3">
+                        <GraduationCap
+                          className="h-6 w-6 text-accent-600"
+                          aria-hidden="true"
+                        />
+                        <span className="rounded-full bg-cream-100 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600">
+                          {prog.tag}
+                        </span>
+                      </div>
+                      <h3 className="font-serif text-xl font-bold text-navy-900">
+                        {prog.code}
+                      </h3>
+                      <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                        {prog.description}
+                      </p>
+                    </div>
+                    <Link
+                      href="/#lead-form"
+                      className="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-accent-600 hover:underline"
+                    >
+                      Enquire About SSLC / HSE
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Link>
                   </div>

@@ -72,6 +72,23 @@ const ELIGIBILITY_ITEMS = [
   },
 ];
 
+const RECOGNITION_BODIES = [
+  "University Grants Commission (UGC)",
+  "Association of Indian Universities (AIU)",
+  "NAAC Accredited",
+  "AICTE Recognised",
+  "Kerala PSC Eligible",
+  "UAE Attestation & Equivalency",
+];
+
+const LEARNING_EXPERIENCE = [
+  "Weekly Classes",
+  "Live + Recorded Sessions",
+  "Doubt Clearing Support",
+  "Industry-Oriented Curriculum",
+  "Online & Offline Exams",
+];
+
 const PERSONAS = [
   "Working professionals seeking a promotion or new qualification without leaving their job.",
   "Mid-career or senior learners in their 30s, 40s, or beyond completing a degree they always planned to pursue (admission depends on qualifications, not age).",
@@ -125,6 +142,51 @@ export function HomeOnlineDegreesOverview() {
               );
             })}
           </div>
+
+          {/* Learning Experience & Accreditation Strip (from Brochure) */}
+          <Reveal delay={0.1}>
+            <div className="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-2">
+              <div className="rounded-2xl bg-white border border-cream-200 p-6 shadow-xs">
+                <h3 className="font-serif text-lg font-bold text-navy-900 mb-3">
+                  The GradeUp Learning Experience
+                </h3>
+                <div className="flex flex-wrap gap-2">
+                  {LEARNING_EXPERIENCE.map((pill) => (
+                    <span
+                      key={pill}
+                      className="rounded-full bg-cream-100 px-3.5 py-1.5 text-xs font-semibold text-navy-900"
+                    >
+                      {pill}
+                    </span>
+                  ))}
+                </div>
+                <p className="mt-4 text-xs font-semibold text-accent-600">
+                  Online education is not an alternative anymore. It&apos;s a
+                  smarter way to grow.
+                </p>
+              </div>
+
+              <div className="rounded-2xl bg-navy-900 text-white p-6 shadow-xs">
+                <h3 className="font-serif text-lg font-bold mb-3">
+                  Accreditation &amp; Recognition
+                </h3>
+                <div className="flex flex-wrap gap-2">
+                  {RECOGNITION_BODIES.map((body) => (
+                    <span
+                      key={body}
+                      className="rounded-full bg-white/10 border border-white/15 px-3.5 py-1.5 text-xs font-medium text-slate-100"
+                    >
+                      {body}
+                    </span>
+                  ))}
+                </div>
+                <p className="mt-4 text-xs text-slate-300">
+                  Recognised Degree Value · Eligible for Govt &amp; Private Jobs
+                  · Valid for Higher Studies
+                </p>
+              </div>
+            </div>
+          </Reveal>
         </div>
 
         {/* Eligibility & Who Should Choose */}

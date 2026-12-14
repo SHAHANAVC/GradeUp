@@ -6,11 +6,11 @@ export function AboutHero() {
     <section className="bg-gradient-to-br from-cream-100 via-cream-50 to-white border-b border-cream-200 py-14 sm:py-20">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center">
         <span className="inline-block rounded-full bg-white border border-cream-200 px-4 py-1.5 text-xs font-semibold text-accent-600 shadow-xs mb-5">
-          About GradeUp
+          Smart People Don&apos;t Quit. They Upgrade.
         </span>
         <h1 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-navy-900 leading-[1.12]">
-          Making Online MBA Admissions{" "}
-          <span className="text-accent-600">Transparent &amp; Student-First</span>
+          Online Education Is Not an Alternative Anymore.{" "}
+          <span className="text-accent-600">It&apos;s a Smarter Way to Grow.</span>
         </h1>
         <p className="mt-5 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed text-slate-700">
           We exist to replace confusing brochures and pushy sales calls with

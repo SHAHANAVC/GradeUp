@@ -11,10 +11,10 @@ export function HomeFinalCta() {
           <div className="lg:col-span-6">
             <Reveal>
               <span className="inline-block rounded-full bg-white/10 px-4 py-1.5 text-xs font-semibold text-accent-500 mb-4">
-                Admissions Open 2026–27
+                Smart People Don&apos;t Quit. They Upgrade.
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
-                Take the Next Step in Your Management Career
+                Still Running the Old Version of You? Upgrade to Version 2.0.
               </h2>
               <p className="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed">
                 Get your personalized Online MBA comparison sheet and fee
