@@ -22,6 +22,10 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
+  icons: {
+    icon: "/images/gradeup-logo.png",
+    apple: "/images/gradeup-logo.png",
+  },
   title: {
     default: "GradeUp | Online MBA Admissions Counselling in India",
     template: "%s | GradeUp",

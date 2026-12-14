@@ -17,19 +17,29 @@ export function AboutPartnersCta() {
               We guide students exclusively toward accredited, UGC-entitled
               Online MBA institutions.
             </p>
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-6">
+            <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
               {UNIVERSITIES.map((uni) => (
                 <div
                   key={uni.id}
-                  className="rounded-2xl bg-white border border-cream-200 px-6 py-4 shadow-xs"
+                  className="overflow-hidden rounded-2xl bg-white border border-cream-200 shadow-xs text-left"
                 >
-                  <Image
-                    src={uni.logo}
-                    alt={uni.name}
-                    width={170}
-                    height={50}
-                    className="h-12 w-auto"
-                  />
+                  <div className="relative h-28 w-full bg-cream-100">
+                    <Image
+                      src={uni.campusImage}
+                      alt={`${uni.name} campus`}
+                      fill
+                      sizes="(max-width: 640px) 100vw, 20vw"
+                      className="object-cover object-center"
+                    />
+                  </div>
+                  <div className="p-3.5">
+                    <div className="text-xs font-bold text-navy-900">
+                      {uni.shortName}
+                    </div>
+                    <div className="text-[11px] text-slate-500 mt-0.5">
+                      {uni.location}
+                    </div>
+                  </div>
                 </div>
               ))}
             </div>
@@ -44,8 +54,8 @@ export function AboutPartnersCta() {
               Have Questions About Your MBA Eligibility or Fees?
             </h2>
             <p className="mt-3 text-sm sm:text-base text-slate-300">
-              Book a free 15-minute consultation with our Bengaluru counselling
-              team today.
+              Book a free 15-minute consultation with our Kozhikode or Dubai
+              counselling team today.
             </p>
             <div className="mt-7">
               <Link

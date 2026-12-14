@@ -16,6 +16,7 @@ export interface University {
   name: string;
   shortName: string;
   logo: string;
+  campusImage: string;
   location: string;
   summary: string;
   duration: string;
@@ -32,6 +33,7 @@ export const UNIVERSITIES: University[] = [
     name: "Amrita Vishwa Vidyapeetham",
     shortName: "Amrita",
     logo: "/images/amrita-logo.svg",
+    campusImage: "/colleges/Amrita Vishwa Vidyapeetham.jpg",
     location: "10 Campuses Across India",
     summary:
       "Leading research-based private institution with over 31,000 students and one of the most respected names in Indian higher education.",
@@ -86,6 +88,7 @@ export const UNIVERSITIES: University[] = [
     name: "Manipal University Jaipur (MUJ)",
     shortName: "Manipal Jaipur",
     logo: "/images/muj-logo.svg",
+    campusImage: "/colleges/manipal/Manipal University Jaipur (MUJ).jpg",
     location: "Jaipur, Rajasthan",
     summary:
       "Part of the Manipal Education and Medical Group, offering UGC-approved online courses equal to regular-campus degrees.",
@@ -133,6 +136,7 @@ export const UNIVERSITIES: University[] = [
     name: "Sikkim Manipal University (SMU)",
     shortName: "Sikkim Manipal",
     logo: "/images/smu-logo.svg",
+    campusImage: "/colleges/sikim/Sikkim Manipal University (SMU).jpg",
     location: "Gangtok, Sikkim",
     summary:
       "Founded in 1995 in partnership between the Government of Sikkim and Manipal Group; a reliable option for working professionals.",
@@ -180,6 +184,7 @@ export const UNIVERSITIES: University[] = [
     name: "GLA University",
     shortName: "GLA Mathura",
     logo: "/images/gla-logo.svg",
+    campusImage: "/colleges/gla/GLA University mathura.jpg",
     location: "Mathura, Uttar Pradesh",
     summary:
       "Strong Business School rising steadily in national and international rankings with global business accreditation.",
@@ -234,6 +239,7 @@ export const UNIVERSITIES: University[] = [
     name: "Yenepoya (Deemed to be University)",
     shortName: "Yenepoya",
     logo: "/images/yenepoya-logo.svg",
+    campusImage: "/colleges/yenepoya/Yenepoya (Deemed to be University).jpg",
     location: "Mangaluru, Karnataka",
     summary:
       "Offers online MBA programs at a very reasonable fee, including a dedicated International Finance track accredited by ACCA, UK.",

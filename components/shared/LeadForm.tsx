@@ -33,6 +33,7 @@ interface LeadFormProps {
   source: string;
   heading?: string;
   subheading?: string;
+  defaultInstitution?: string;
   id?: string;
   className?: string;
 }
@@ -41,6 +42,7 @@ export function LeadForm({
   source,
   heading = "Advance Your Career",
   subheading = "Get free 1-on-1 Online MBA counselling, fee comparison & scholarship guidance.",
+  defaultInstitution = "",
   id = "lead-form",
   className = "",
 }: LeadFormProps) {
@@ -60,7 +62,7 @@ export function LeadForm({
       fullName: "",
       email: "",
       mobile: "",
-      institution: "",
+      institution: defaultInstitution,
       consent: true,
       source,
     },
