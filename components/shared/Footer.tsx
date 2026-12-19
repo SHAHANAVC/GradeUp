@@ -27,7 +27,7 @@ const SOCIAL_LINKS = [
 export function Footer() {
   const currentYear = 2026;
   return (
-    <footer className="bg-navy-900 text-slate-300 border-t border-slate-800">
+    <footer className="bg-navy-900 text-slate-300 border-t-4 border-accent-600">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand Column */}

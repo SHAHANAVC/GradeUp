@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   ShieldCheck,
   BadgeIndianRupee,
@@ -80,7 +81,16 @@ export function HomeWhyUs() {
                 GradeUp gives you honest, side-by-side university guidance—at
                 zero counselling cost.
               </p>
-              <div className="mt-6 rounded-2xl bg-cream-50 border border-cream-200 p-4 text-xs text-slate-700 space-y-1.5">
+              <div className="mt-5 overflow-hidden rounded-2xl border border-cream-200 shadow-xs">
+                <Image
+                  src="/images/counselling-desk.jpg"
+                  alt="GradeUp admissions counsellor guiding a student"
+                  width={640}
+                  height={420}
+                  className="h-48 w-full object-cover object-top transition-transform duration-500 hover:scale-105"
+                />
+              </div>
+              <div className="mt-4 rounded-2xl bg-cream-50 border border-cream-200 p-4 text-xs text-slate-700 space-y-1.5">
                 <div className="font-bold text-navy-900">Ready to Upgrade?</div>
                 <div>India: {SITE_CONFIG.phoneDisplay}</div>
                 <div>Dubai: {SITE_CONFIG.dubaiPhoneDisplay}</div>

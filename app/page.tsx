@@ -3,6 +3,7 @@ import { SITE_CONFIG } from "@/lib/constants";
 import { HomeHero } from "@/components/home/HomeHero";
 import { TrustStrip } from "@/components/home/TrustStrip";
 import { SpecializationsGrid } from "@/components/home/SpecializationsGrid";
+import { ProgramFinder } from "@/components/home/ProgramFinder";
 import { HowGradeUpHelps } from "@/components/home/HowGradeUpHelps";
 import { HomeOnlineDegreesOverview } from "@/components/home/HomeOnlineDegreesOverview";
 import { HomeCareersAndChecklist } from "@/components/home/HomeCareersAndChecklist";
@@ -35,6 +36,7 @@ export default function HomePage() {
       <HomeHero />
       <TrustStrip />
       <SpecializationsGrid />
+      <ProgramFinder />
       <HowGradeUpHelps />
       <HomeOnlineDegreesOverview />
       <HomeCareersAndChecklist />

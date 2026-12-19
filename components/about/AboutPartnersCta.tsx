@@ -47,13 +47,13 @@ export function AboutPartnersCta() {
         </div>
       </section>
 
-      <section className="py-16 bg-navy-900 text-white text-center">
+      <section className="py-16 bg-gradient-to-br from-cream-50 via-cream-100 to-accent-50/60 text-navy-900 text-center border-t border-cream-200">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold">
               Have Questions About Your MBA Eligibility or Fees?
             </h2>
-            <p className="mt-3 text-sm sm:text-base text-slate-300">
+            <p className="mt-3 text-sm sm:text-base text-slate-600">
               Book a free 15-minute consultation with our Kozhikode or Dubai
               counselling team today.
             </p>

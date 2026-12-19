@@ -2,18 +2,18 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #111827;
-  /* Clean Neutral Surfaces (uniwherecity.com style) */
-  --cream-50: #f8f9fc;
-  --cream-100: #f3f4f6;
-  --cream-200: #e5e7eb;
-  /* Deep Charcoal Ink & Dark Sections */
-  --navy-900: #111827;
-  --navy-800: #1f2937;
-  /* Deep Royal Violet Primary Accent (uniwherecity.com style) */
-  --accent-50: #f5f3ff;
-  --accent-500: #6d28d9;
-  --accent-600: #522b8e;
+  --foreground: #0f2443;
+  /* Clean Cool Ice-Slate Surfaces matching GradeUp Logo */
+  --cream-50: #f4f8fa;
+  --cream-100: #eaf2f6;
+  --cream-200: #d8e5ee;
+  /* Deep Navy from GradeUp Logo */
+  --navy-900: #122847;
+  --navy-800: #1b365d;
+  /* Vibrant Emerald Green from GradeUp Logo */
+  --accent-50: #ecfdf5;
+  --accent-500: #2bb673;
+  --accent-600: #1b9c60;
   interpolate-size: allow-keywords;
 }
 
@@ -45,7 +45,7 @@ body {
 
 /* Accessible focus indicator across interactive controls */
 :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
-  outline: 3px solid #522b8e;
+  outline: 3px solid #1b9c60;
   outline-offset: 3px;
 }
 
@@ -67,11 +67,11 @@ body {
   height: 6px;
 }
 .subtle-scrollbar::-webkit-scrollbar-track {
-  background: #f3f4f6;
+  background: #eaf2f6;
   border-radius: 9999px;
 }
 .subtle-scrollbar::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: #94a3b8;
   border-radius: 9999px;
 }
 
