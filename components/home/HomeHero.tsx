@@ -29,12 +29,14 @@ export function HomeHero() {
                 className="h-4 w-4 text-emerald-300"
                 aria-hidden="true"
               />
-              Online Degree Consultants in India · Kozhikode &amp; Dubai
+              Smart People Don&apos;t Quit. They Upgrade. · Kozhikode &amp; Dubai
             </span>
 
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-white leading-[1.08]">
-              Smart People Don&apos;t Quit.{" "}
-              <span className="text-emerald-200">They Upgrade.</span>
+            <h1 className="font-serif text-3xl sm:text-4xl lg:text-[2.85rem] font-extrabold tracking-tight text-white leading-[1.12]">
+              Online Degree Consultants in India –{" "}
+              <span className="text-emerald-200">
+                Your Guide to Recognized Online Degrees
+              </span>
             </h1>
 
             <p className="mt-4 max-w-xl text-base sm:text-lg leading-relaxed text-emerald-50/95">

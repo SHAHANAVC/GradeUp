@@ -51,24 +51,29 @@ const ONLINE_BENEFITS = [
 
 const ELIGIBILITY_ITEMS = [
   {
-    title: "Undergraduate (BBA, B.Com, BCA, BA)",
+    title: "Undergraduate programmes (BBA, B.Com, BCA, BA)",
     detail:
-      "Cleared Class 12th or equivalent from a recognized board. Some BCA programs may require 10+2 Mathematics or a bridge course.",
+      "You should have cleared Class 12th or equivalent from a recognized board. Minimum marks required for online degree programs would vary from university to university. Some computer programs might require you to have studied mathematics at 10+2 level or you might have to take a bridge course in mathematics.",
   },
   {
-    title: "Postgraduate (MBA, M.Com, MCA, MA)",
+    title: "Postgraduate programs (MBA, M.Com, MCA, MA)",
     detail:
-      "Bachelor's degree from a recognized university with ~50% aggregate marks (subject preferences apply for certain programs like M.Com).",
+      "For online postgraduate programs, you need to be a graduate from a recognized university. The minimum percentage of marks required would be around 50% in aggregate. Some online postgraduate programs might prefer graduates with a particular subject background, e.g. for M.Com, graduates with a commerce background would be preferred.",
   },
   {
-    title: "Work Experience & Entrance Exams",
+    title: "Work experience",
     detail:
-      "Work experience is usually not compulsory (though helpful for MBA), and entrance exams are generally not required at partner universities.",
+      "Usually not compulsory, though it can strengthen your application, especially for an MBA.",
   },
   {
-    title: "Abroad Students & Documents",
+    title: "Entrance exam",
     detail:
-      "International qualifications may require an AIU equivalence certificate. Keep 10th & 12th certificates, ID proof, passport photo, and mark lists ready.",
+      "Generally, not required for online programmes at our partner universities.",
+  },
+  {
+    title: "Students from Abroad",
+    detail:
+      "You may need an equivalence certificate from the Association of Indian Universities (AIU).",
   },
 ];
 
@@ -200,9 +205,12 @@ export function HomeOnlineDegreesOverview() {
               <h2 className="font-serif text-2xl sm:text-3xl font-bold text-navy-900">
                 Eligibility: Who Can Apply for an Online Degree?
               </h2>
-              <p className="mt-2 text-sm text-slate-600">
-                Requirements vary by university—our counsellors verify your
-                eligibility against the latest guidelines before you apply.
+              <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                The eligibility for the online degree programs can vary from one
+                university to another and for different programs. Therefore, it
+                is better to get the exact details from our online degree
+                consultants in India—we will update the latest information after
+                checking your eligibility for the degree program of your choice.
               </p>
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {ELIGIBILITY_ITEMS.map((el) => (
@@ -219,27 +227,47 @@ export function HomeOnlineDegreesOverview() {
                   </div>
                 ))}
               </div>
+              <p className="mt-4 rounded-xl bg-white border border-cream-200 px-4 py-3 text-xs sm:text-sm text-slate-700">
+                <strong className="text-navy-900">
+                  Keep the following documents ready:{" "}
+                </strong>
+                10th and 12th certificates, ID proof, a passport-size photo and
+                your previous mark lists.
+              </p>
             </Reveal>
           </div>
 
           <div className="lg:col-span-5">
             <Reveal delay={0.08}>
-              <div className="h-full rounded-2xl bg-white border border-cream-200 p-6 sm:p-7 shadow-xs">
-                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-accent-600 mb-2">
-                  <Users className="h-4 w-4" aria-hidden="true" />
-                  Ideal Learners
+              <div className="h-full rounded-2xl bg-white border border-cream-200 p-6 sm:p-7 shadow-xs flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-accent-600 mb-2">
+                    <Users className="h-4 w-4" aria-hidden="true" />
+                    Ideal Learners
+                  </div>
+                  <h2 className="font-serif text-2xl font-bold text-navy-900 mb-2">
+                    Who Should Choose an Online Degree?
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-600 mb-4">
+                    Grade Up is an experienced online degree consultant. We help
+                    students find the best online degree programs to fit their
+                    needs and also assist with the entire application process.
+                    You may be a good fit if you are:
+                  </p>
+                  <ul className="space-y-3 text-sm text-slate-700">
+                    {PERSONAS.map((p) => (
+                      <li key={p} className="flex items-start gap-2.5">
+                        <span className="mt-1.5 h-2 w-2 rounded-full bg-accent-600 shrink-0" />
+                        <span>{p}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <h2 className="font-serif text-2xl font-bold text-navy-900 mb-4">
-                  Who Should Choose an Online Degree?
-                </h2>
-                <ul className="space-y-3 text-sm text-slate-700">
-                  {PERSONAS.map((p) => (
-                    <li key={p} className="flex items-start gap-2.5">
-                      <span className="mt-1.5 h-2 w-2 rounded-full bg-accent-600 shrink-0" />
-                      <span>{p}</span>
-                    </li>
-                  ))}
-                </ul>
+                <p className="mt-5 pt-4 border-t border-cream-200 text-xs leading-relaxed text-slate-600">
+                  Online study does need self-discipline, because there will not
+                  be peer pressure or direct guidance of teachers. Plan on a few
+                  hours every week and you&apos;ll be fine.
+                </p>
               </div>
             </Reveal>
           </div>

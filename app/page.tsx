@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/lib/constants";
 import { HomeHero } from "@/components/home/HomeHero";
 import { TrustStrip } from "@/components/home/TrustStrip";
+import { HomeIntro } from "@/components/home/HomeIntro";
 import { SpecializationsGrid } from "@/components/home/SpecializationsGrid";
 import { ProgramFinder } from "@/components/home/ProgramFinder";
 import { HowGradeUpHelps } from "@/components/home/HowGradeUpHelps";
@@ -35,6 +36,7 @@ export default function HomePage() {
     <>
       <HomeHero />
       <TrustStrip />
+      <HomeIntro />
       <SpecializationsGrid />
       <ProgramFinder />
       <HowGradeUpHelps />

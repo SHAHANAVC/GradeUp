@@ -376,6 +376,13 @@ export function SpecializationsGrid() {
             </motion.div>
           )}
         </AnimatePresence>
+
+        <p className="mt-6 text-xs sm:text-sm text-slate-600">
+          Online MBA programs in India also offer Operations, Business
+          Analytics, AI, ESG &amp; International Management depending on the
+          university and intake. Tell us what you&apos;re aiming for, and
+          we&apos;ll show you what&apos;s currently available.
+        </p>
       </div>
     </section>
   );

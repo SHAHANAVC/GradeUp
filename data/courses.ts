@@ -388,7 +388,7 @@ export const COURSES: Record<string, CourseData> = {
       "2-year UGC approved Online MBA in Logistics & Supply Chain Management. Compare Amrita, MUJ, SMU, GLA & Yenepoya fees (INR 89,500–2,63,500) with GradeUp.",
     targetKeyword: "online mba in logistics and supply chain",
     heroSubheading:
-      "Build a Career in Moving Goods — Live & Recorded Classes While You Work",
+      "Build a Career in Moving Goods",
     heroParagraph1:
       "An Online MBA in Logistics and Supply Chain Management teaches you the ins and outs of managing supplies within a business, from sourcing to delivery. This is a 2-year UGC approved postgraduate degree that you can pursue while working, carrying the same value as a standard on-campus MBA for employment, government examinations, and higher studies.",
     heroParagraph2:
@@ -492,53 +492,74 @@ export const COURSES: Record<string, CourseData> = {
     },
     careers: [
       {
-        role: "Supply Chain & Operations Manager",
-        salaryRange: "End-to-End Flow & Process",
-        sectors: ["Manufacturing", "E-Commerce", "Retail"],
-        description:
-          "Manage the entire flow of materials and products from suppliers to customers while optimizing operations.",
-      },
-      {
         role: "Procurement / Purchase Manager",
         salaryRange: "Sourcing & Vendor Strategy",
-        sectors: ["FMCG", "Automotive", "Pharma"],
+        sectors: ["FMCG", "Automotive", "Manufacturing"],
         description:
-          "Source materials and services, manage vendor relationships, and control purchasing costs.",
+          "Source materials and services, manage vendor relationships, and manage costs in purchasing.",
       },
       {
-        role: "Logistics & Fleet Manager",
-        salaryRange: "Transport & Distribution",
-        sectors: ["3PL & Shipping", "Warehousing", "D2C"],
+        role: "Operations Manager",
+        salaryRange: "Process & Efficiency",
+        sectors: ["Manufacturing", "Retail", "E-Commerce"],
         description:
-          "Plan and manage transport routes, vehicles, carriers, warehousing, and last-mile delivery.",
+          "Improve processes and operations across the business.",
+      },
+      {
+        role: "Supply Chain Manager",
+        salaryRange: "End-to-End Material Flow",
+        sectors: ["E-Commerce", "FMCG", "Consulting"],
+        description:
+          "Manage the entire flow of materials and products from suppliers to customers.",
+      },
+      {
+        role: "Logistics Manager",
+        salaryRange: "Transport & Delivery",
+        sectors: ["Shipping", "3PL", "Warehousing"],
+        description:
+          "Plan and manage transport, warehousing and delivery.",
       },
       {
         role: "Demand / Supply Planner",
-        salaryRange: "Forecasting & S&OP",
+        salaryRange: "Forecasting & Stock",
         sectors: ["Quick Commerce", "Retail", "Electronics"],
         description:
-          "Predict customer demand and plan inventory stock levels accurately.",
+          "Predict demand, and plan stock accordingly.",
       },
       {
         role: "Warehouse & Stock Manager",
-        salaryRange: "Fulfillment & Inventory",
+        salaryRange: "Inventory & Orders",
         sectors: ["Warehousing", "E-Commerce", "Cold Chain"],
         description:
-          "Manage stock accuracy, order fulfillment, and warehouse data keeping.",
+          "Manage stock and ensure accurate orders and data keeping.",
       },
       {
-        role: "Import / Export & Trade Compliance Executive",
+        role: "Transportation / Fleet Manager",
+        salaryRange: "Routes & Carriers",
+        sectors: ["Logistics", "Fleet Ops", "Distribution"],
+        description:
+          "Manage routes, vehicles, transport providers and costs.",
+      },
+      {
+        role: "Import / Export / Trade Compliance Executive",
         salaryRange: "Global Trade & Customs",
         sectors: ["Shipping", "Freight Forwarding", "EXIM"],
         description:
-          "Manage international shipping documentation, customs clearance, and trade compliance.",
+          "Manage documentation, customs and international shipping.",
       },
       {
-        role: "Supply Chain Analyst & Consultant",
-        salaryRange: "Data & Advisory",
-        sectors: ["Consulting", "Tech", "Global Enterprises"],
+        role: "Supply Chain Analyst",
+        salaryRange: "Data & Cost Optimization",
+        sectors: ["Tech", "Consulting", "Retail"],
         description:
-          "Use data to identify delays, cost inefficiencies, and supply chain improvements.",
+          "Use data to identify issues causing delays, inefficiencies in costs and improvements.",
+      },
+      {
+        role: "Supply Chain Consultancy",
+        salaryRange: "Strategic Advisory",
+        sectors: ["Consulting Firms", "Global Enterprises"],
+        description:
+          "Advise companies on improving their supply chain.",
       },
     ],
     thingsToCheck: [
@@ -668,11 +689,13 @@ export const COURSES: Record<string, CourseData> = {
       "2-year UGC-entitled MBA in HR online courses. Compare Amrita, MUJ, SMU, GLA & Yenepoya fees (INR 89,500–2,59,500), eligibility & career scope with GradeUp.",
     targetKeyword: "mba in hr online courses",
     heroSubheading:
-      "Build a Career in Human Resource Management Without Pausing Your Life",
+      "Build a Career Without Pausing Your Life",
     heroParagraph1:
-      "MBA in HR online courses are 2-year postgraduate degrees that teach you how to effectively recruit, develop, motivate, and manage people. Complete the course in your own time using live and pre-recorded classes while earning a UGC-entitled degree.",
+      "MBA in HR online courses are 2-year postgraduate courses that teach students how to effectively recruit, develop, motivate and manage people. Students can complete this course in their own time, using live and pre-recorded classes, and still gain a degree entitled by the UGC.",
     heroParagraph2:
-      "At GradeUp, we partner with over 30 universities from our offices in Kozhikode and Dubai. We don't push any single university—instead, we understand your goals, budget (approx. INR 89,500 – INR 2,59,500), and availability to match you with the best NAAC A+/A++ university and guide you from initial counselling to admission confirmation.",
+      "At Grade Up, we help students and working professionals make the best choice for an online recognised degree. Based in Kozhikode and Dubai with 30+ university partnerships, we do not push a particular university—instead, we understand your goals, budget (approx. INR 89,500 – INR 2,59,500) and availability to match you with the best NAAC A+/A++ university from initial counselling to final admission confirmation.",
+    heroParagraph3:
+      "What to expect: 2 years duration (4 semesters, extendable up to 4 years at Amrita & MUJ), live + pre-recorded classes with clarifications, minimum 50% graduation eligibility (no work experience mandatory), plus free academic guidance, application support, EMI options and placement support.",
     eligibility: [
       {
         title: "Qualifications",
@@ -764,42 +787,63 @@ export const COURSES: Record<string, CourseData> = {
         salaryRange: "People Operations & Policy",
         sectors: ["IT / ITeS", "Healthcare", "Manufacturing"],
         description:
-          "Manage people operations, HR policies, and employee support across the organization.",
+          "Managing people operations, policies and answering employee queries.",
       },
       {
         role: "Talent Acquisition Manager / Recruiter",
         salaryRange: "Hiring & Employer Brand",
         sectors: ["Tech Startups", "Banking & Finance", "Consultancy"],
         description:
-          "Source, assess, quality-check, and recruit top talent for growing teams.",
+          "Finding, assessing, quality checking and recruiting suitable talents for the company.",
       },
       {
-        role: "Training & Development / Employee Relations Manager",
-        salaryRange: "Capability & Culture",
-        sectors: ["Retail", "Hospitality", "Enterprise"],
+        role: "Training and Development Manager",
+        salaryRange: "Learning & Upskilling",
+        sectors: ["IT / ITeS", "Retail", "Enterprise"],
         description:
-          "Build employee skill programs while managing engagement, culture, and conflict resolution.",
+          "Creating training plans to develop employee skills.",
       },
       {
-        role: "Compensation, Payroll & HR Operations Manager",
-        salaryRange: "Total Rewards & Compliance",
+        role: "Employee Relations Manager",
+        salaryRange: "Engagement & Culture",
+        sectors: ["Hospitality", "Manufacturing", "Retail"],
+        description:
+          "Managing conflicts, employee issues, employee engagement and culture.",
+      },
+      {
+        role: "Compensation and Benefits Analyst",
+        salaryRange: "Total Rewards",
         sectors: ["BFSI", "MNCs", "GCC Corporates"],
         description:
-          "Design pay structures, incentives, and benefits while ensuring accurate payroll and compliance.",
+          "Designing pay structures, incentives and benefits.",
+      },
+      {
+        role: "HR Operations Manager / Payroll Specialist",
+        salaryRange: "Payroll & Compliance",
+        sectors: ["IT / ITeS", "Healthcare", "Start-ups"],
+        description:
+          "Ensuring payroll, records and compliance are accurate and timely.",
       },
       {
         role: "HR Analyst (People Analytics)",
         salaryRange: "Workforce Data Strategy",
-        sectors: ["SaaS", "Consulting", "Startups"],
+        sectors: ["SaaS", "Consulting", "Banking & Finance"],
         description:
-          "Use workforce data to guide recruitment, retention, and performance decisions.",
+          "Using workforce data to make informed decisions on recruitment, retention and performance.",
       },
       {
-        role: "HR Business Partner / OD Consultant",
-        salaryRange: "Executive Advisory",
-        sectors: ["India & GCC Corporates", "Advisory"],
+        role: "HR Business Partner",
+        salaryRange: "Strategic Alignment",
+        sectors: ["India & GCC Corporates", "MNCs"],
         description:
-          "Partner with business leaders to align people strategy, culture, and organizational change.",
+          "Collaborating with business leaders to ensure people strategies align with business goals.",
+      },
+      {
+        role: "HR Consultant / Organisational Development Specialist",
+        salaryRange: "Advisory & Change",
+        sectors: ["Consultancy", "Enterprise", "Start-ups"],
+        description:
+          "Giving advice to companies on organisation, culture and required changes.",
       },
     ],
     thingsToCheck: [
@@ -848,26 +892,44 @@ export const COURSES: Record<string, CourseData> = {
       {
         title: "Working Professionals",
         description:
-          "Professionals aiming for larger HR or management roles without taking 2 years off work.",
+          "Want to progress in your career or take on a larger role, but cannot take 2 years out of work to study.",
         highlight: "No Career Break",
       },
       {
-        title: "HR Executives & Team Leads",
+        title: "HR Executives / Team Leads",
         description:
-          "Practitioners with workplace HR experience seeking a formal MBA to step into leadership.",
-        highlight: "Step Into HR Management",
+          "Have gained practical knowledge by working in human resource management, and want a formal qualification to move into management.",
+        highlight: "Step Into Management",
       },
       {
-        title: "Career Changers & Restarters",
+        title: "Career Changers",
         description:
-          "Professionals pivoting from sales, ops, IT, or teaching—or returning after a career break.",
-        highlight: "Structured Re-Entry & Pivot",
+          "Have worked in sales, operations, teaching or IT and are interested in working with people.",
+        highlight: "Pivot Into HR",
       },
       {
-        title: "Mid-Career, Business Owners & Gulf Residents",
+        title: "Mid-Career or Senior Learners (30s, 40s+)",
         description:
-          "Learners aged 30s/40s+, entrepreneurs managing teams, and residents across Kerala or Dubai studying without relocating.",
-        highlight: "Age-Flexible & Location-Free",
+          "If you have always wanted to do an MBA, with this flexible course age does not matter—only your degree and minimum marks.",
+        highlight: "Age Does Not Matter",
+      },
+      {
+        title: "Individuals Returning After Career Break",
+        description:
+          "A recognised structured qualification can give you more confidence to get back into work.",
+        highlight: "Confident Re-Entry",
+      },
+      {
+        title: "Business Owners & Managers",
+        description:
+          "If you have a team, having good people skills can directly improve business performance.",
+        highlight: "Lead Teams Better",
+      },
+      {
+        title: "Learners in the Gulf & Across India",
+        description:
+          "No need to relocate—whether you are in Kerala, Dubai or elsewhere, you can study from your comfortable space.",
+        highlight: "Study From Anywhere",
       },
     ],
     skills: [
@@ -877,39 +939,44 @@ export const COURSES: Record<string, CourseData> = {
       { name: "Employee Relations & Labour Law", category: "Legal" },
       { name: "Organisational Development & Change", category: "Leadership" },
       { name: "HR Analytics & People Data", category: "Analytics" },
-      { name: "Leadership & Negotiation", category: "Communication" },
-      { name: "Business Essentials (Finance, Ops, Strategy)", category: "Core" },
+      { name: "Leadership & Communication", category: "Communication" },
+      { name: "Business Skills (Finance, Marketing, Ops, Strategy)", category: "Core" },
     ],
     whyChooseUs: [
       {
         title: "Professional Unbiased Support",
         description:
-          "Free academic guidance focused purely on the best recommendation for your career.",
+          "We provide free academic guidance and make sure to give you the best recommendation for you.",
       },
       {
-        title: "30+ University Partnerships",
+        title: "Wide Range of Options (30+ Universities)",
         description:
-          "Access Amrita, Manipal University Jaipur, Sikkim Manipal University, GLA, and Yenepoya.",
+          "Partnerships with 30+ universities including Amrita, Manipal University Jaipur, Sikkim Manipal University, GLA and Yenepoya.",
       },
       {
-        title: "Recognised UGC & NAAC Options",
+        title: "Recognised Options (UGC & NAAC A+/A++)",
         description:
-          "Partnered with UGC-entitled universities carrying strong NAAC A+/A++ ratings.",
+          "Partnerships with UGC entitled universities carrying high NAAC accreditation (minimum A+ grade).",
       },
       {
         title: "Personalised Recommendations",
         description:
-          "Shortlists tailored to your exact budget, weekly availability, and career goals.",
+          "We shortlist options based on your budget, availability and career goals.",
       },
       {
-        title: "Full Support Beyond Enrolment",
+        title: "Full Support",
         description:
-          "Assistance with documents, EMI options, LMS onboarding, UAE attestation, and placement support.",
+          "Support with choosing the course, preparing documents, understanding costs and confirming your place.",
       },
       {
-        title: "Offices in Kozhikode & Dubai",
+        title: "Affordable and EMI Options",
         description:
-          "Meet us at HILITE Business Park (Kozhikode) or Century Mall, Al Mamzar (Dubai).",
+          "Clear pricing (INR 89,500–INR 2,59,500) and easy monthly EMI payment options.",
+      },
+      {
+        title: "Support Beyond Enrolment",
+        description:
+          "Support with your learning platform, resources, UAE attestation and placements—plus offices in Kozhikode & Dubai.",
       },
     ],
   },
@@ -918,12 +985,12 @@ export const COURSES: Record<string, CourseData> = {
     specialization: "Marketing",
     h1: "MBA in Marketing Online",
     metaTitle:
-      "MBA in Marketing Online – Build a Smart Career, We Will Guide You",
+      "MBA in Marketing Online – Build a Smart, We Will Guide You",
     metaDescription:
       "2-year UGC-entitled MBA in marketing online focusing on consumer awareness, brand development & sales. Compare Amrita, MUJ, SMU, GLA & Yenepoya fees with GradeUp.",
     targetKeyword: "mba in marketing online",
     heroSubheading:
-      "Build a Smart Career in Brand, Digital & Sales — We Will Guide You",
+      "Build a Smart, We Will Guide You",
     heroParagraph1:
       "MBA in marketing online is a two-year post-graduate programme focusing on consumer awareness, brand development, and sales. Classes are delivered both live and via pre-recorded sessions so you can study while continuing to work—and graduate with a UGC-entitled qualification.",
     heroParagraph2:
@@ -1015,46 +1082,74 @@ export const COURSES: Record<string, CourseData> = {
     },
     careers: [
       {
-        role: "Marketing & Brand Manager",
-        salaryRange: "Strategy & Brand Equity",
-        sectors: ["FMCG", "D2C Brands", "Consumer Tech"],
+        role: "Marketing Manager",
+        salaryRange: "Strategy & Campaigns",
+        sectors: ["FMCG", "Consumer Tech", "Services"],
         description:
-          "Oversee marketing strategy, campaigns, spend, and brand image development.",
+          "Overseeing marketing strategy, campaigns and expenditure.",
+      },
+      {
+        role: "Brand Manager",
+        salaryRange: "Brand Equity",
+        sectors: ["FMCG", "D2C Brands", "Retail"],
+        description:
+          "Controlling and developing a brand's image and memory.",
       },
       {
         role: "Digital Marketing Manager",
-        salaryRange: "SEO, Paid & Lifecycle",
+        salaryRange: "SEO, Paid & Content",
         sectors: ["SaaS", "E-Commerce", "Agencies"],
         description:
-          "Lead digital marketing efforts across SEO, social media, paid advertising, content, and email.",
+          "Leading digital marketing efforts including SEO, social media, paid advertising, content and email.",
       },
       {
         role: "Product / Product Marketing Manager",
         salaryRange: "GTM & Consumer Fit",
         sectors: ["Tech", "FinTech", "Enterprise"],
         description:
-          "Ensure products meet consumer needs and connect them effectively to target markets.",
+          "Ensuring that a product meets consumer needs and connecting them.",
       },
       {
-        role: "Market Research & Advertising Manager",
-        salaryRange: "Insights & Creative Media",
-        sectors: ["Media", "Consulting", "Research Firms"],
+        role: "Market Research Analyst",
+        salaryRange: "Consumer & Trend Insights",
+        sectors: ["Consulting", "Research Firms", "FMCG"],
         description:
-          "Analyse consumers, competition, and trends while managing creative and media agencies.",
+          "Analysing consumers, competition and trends to ensure decisions are fact based.",
       },
       {
-        role: "Sales / Business Development & CRM Manager",
-        salaryRange: "Revenue & Retention",
-        sectors: ["B2B Services", "Telecom", "Retail"],
+        role: "Advertising Manager",
+        salaryRange: "Creative & Media Planning",
+        sectors: ["Media", "Advertising Agencies", "Brands"],
         description:
-          "Expand sales pipelines, client bases, and customer loyalty programs.",
+          "Managing creative, media planning and advertising agencies.",
       },
       {
-        role: "E-Commerce & Retail Marketing Lead",
-        salaryRange: "Omnichannel Growth",
+        role: "Sales / Business Development Manager",
+        salaryRange: "Revenue & Alliances",
+        sectors: ["B2B Services", "Telecom", "Enterprise"],
+        description:
+          "Expanding sales, client bases and business alliances.",
+      },
+      {
+        role: "CRM / Customer Experience Manager",
+        salaryRange: "Retention & Loyalty",
+        sectors: ["Retail", "Hospitality", "SaaS"],
+        description:
+          "Ensuring customers are satisfied and continue to remain loyal.",
+      },
+      {
+        role: "E-Commerce & Retail Marketing",
+        salaryRange: "Online Store & CX",
         sectors: ["E-Commerce", "Retail Chains", "D2C"],
         description:
-          "Manage online storefronts, omnichannel marketing, and end-to-end customer experience.",
+          "Managing an online store and both marketing and the customer experience.",
+      },
+      {
+        role: "Senior Management & Entrepreneurship",
+        salaryRange: "Leadership & Business",
+        sectors: ["Startups", "Own Businesses", "Corporates"],
+        description:
+          "Graduates often set up their own businesses; GradeUp also supports placements (without guaranteeing employment).",
       },
     ],
     thingsToCheck: [
@@ -1101,27 +1196,51 @@ export const COURSES: Record<string, CourseData> = {
     ],
     whoShouldChoose: [
       {
-        title: "Working, Sales & Digital Pros",
+        title: "Working Professionals",
         description:
-          "Professionals in sales, digital, or advertising wanting a recognised MBA to step into management without leaving work.",
+          "You wish to advance your career but are unable to suspend work and income in order to study.",
         highlight: "Advance Without Quitting",
       },
       {
-        title: "Career Changers & Mid-Career Learners",
+        title: "Sales, Digital or Advertising Professionals",
         description:
-          "Professionals from IT, teaching, ops, or banking—or learners in their 30s/40s+—transitioning into brand and digital roles.",
+          "Having gained experience in these fields, you desire a recognised qualification in order to move into management.",
+        highlight: "Step Into Management",
+      },
+      {
+        title: "Career Changers",
+        description:
+          "You are currently working in teaching, operations, IT or banking and wish to transition into brand, digital and/or management roles.",
+        highlight: "Pivot Into Marketing",
+      },
+      {
+        title: "Mid & Senior Career Professionals",
+        description:
+          "Aged 30s, 40s and above—always wanted to achieve an MBA, and age is not a determining factor for entry.",
         highlight: "Age Is No Barrier",
       },
       {
-        title: "Business Owners, Freelancers & Restarters",
+        title: "Business Owners & Entrepreneurs",
         description:
-          "Entrepreneurs scaling sales, consultants building credibility, and individuals returning after a career break.",
-        highlight: "Grow Revenue & Credibility",
+          "Whether you own a retail outlet, clinic, business or start-up, marketing knowledge is highly relevant to sales.",
+        highlight: "Grow Your Business",
+      },
+      {
+        title: "Individuals Returning After Career Break",
+        description:
+          "Structured and recognised qualifications can help you confidently re-enter the workforce.",
+        highlight: "Confident Re-Entry",
+      },
+      {
+        title: "Freelancers & Consultants",
+        description:
+          "An official MBA enhances credibility when approaching larger clients or applying for full-time employment.",
+        highlight: "Build Client Credibility",
       },
       {
         title: "Gulf & Indian Residents",
         description:
-          "Learners in Kerala, Dubai, or anywhere in India/GCC studying online with zero relocation.",
+          "As this is an online programme, there is no necessity to relocate—study from Kerala, Dubai or elsewhere.",
         highlight: "Study From Anywhere",
       },
     ],
@@ -1139,66 +1258,102 @@ export const COURSES: Record<string, CourseData> = {
     ],
     courseTypes: [
       {
-        title: "MBA in Marketing (Single Specialism)",
+        title: "MBA in Marketing",
         duration: "24 Months",
-        idealFor: "Focused marketing learners at Amrita, MUJ, GLA, or Yenepoya",
+        idealFor: "Amrita, Manipal University Jaipur, GLA and Yenepoya",
         focus:
-          "Consumer behaviour, brand management, sales & distribution, marketing research, and CRM.",
+          "Exclusively focused on marketing: consumer behaviour, brand management, sales & distribution, marketing research and CRM.",
       },
       {
         title: "MBA with Marketing (Dual Specialization)",
         duration: "24 Months",
-        idealFor: "Professionals pairing Marketing with Finance or HR (SMU, MUJ, Yenepoya)",
+        idealFor: "Sikkim Manipal University, Manipal University Jaipur & Yenepoya (Marketing + Finance)",
         focus:
-          "Marketing as primary specialism combined with a second functional area.",
+          "Marketing is always the first part of this double specialism, paired with a second functional specialism.",
       },
       {
         title: "MBA in Digital Marketing",
         duration: "24 Months",
-        idealFor: "Digital specialists (dedicated at MUJ; elective track at Amrita)",
+        idealFor: "Manipal University Jaipur (standalone) & Amrita (optional specialism)",
         focus:
-          "Digital marketing, social media, e-marketing, media planning, and digital entrepreneurship.",
+          "Predominantly digital orientated: digital marketing, social media, e-marketing, media planning and digital entrepreneurship.",
       },
       {
         title: "MBA in Retail Management",
         duration: "24 Months",
-        idealFor: "Retail & e-commerce managers (available at Manipal University Jaipur)",
+        idealFor: "Available at Manipal University Jaipur",
         focus:
-          "Retail marketing, e-retailing, retail CRM, buying, and merchandising.",
+          "Retail marketing, e-retailing, retail customer relationship management, sales & distribution, retail buying and merchandising.",
       },
       {
-        title: "Advertising, Sales, Analytics & International Tracks",
+        title: "Advertising & Brand Specialism",
         duration: "24 Months",
-        idealFor: "Targeted brand, B2B sales, data-driven marketing, or global expansion roles",
+        idealFor: "Creative & brand-focused marketing careers",
         focus:
-          "Advertising & brand management, sales & distribution, marketing analytics, or international marketing.",
+          "Advertising and brand management, advertising management and sales promotion or marketing communications.",
+      },
+      {
+        title: "Sales & Distribution",
+        duration: "24 Months",
+        idealFor: "Those aiming for a sales or business development career",
+        focus:
+          "Emphasises sales and distribution management together with fundamental supply chain knowledge.",
+      },
+      {
+        title: "Research & Analytics Focus",
+        duration: "24 Months",
+        idealFor: "Learners wishing to work in research, analysis and strategy",
+        focus:
+          "Marketing research and data-driven marketing where available across intakes.",
+      },
+      {
+        title: "International Marketing Specialism",
+        duration: "24 Months",
+        idealFor: "Optional specialism at Manipal University Jaipur",
+        focus:
+          "Analyses how and where brands develop and expand internationally.",
       },
     ],
     whyChooseUs: [
       {
-        title: "Personalised, Not Sales-Orientated",
+        title: "Personalised, Not Sales Orientated",
         description:
-          "Free academic advisory recommending what genuinely fits your needs and circumstances.",
+          "We provide free academic advisory and make recommendations based on your needs and circumstances.",
       },
       {
-        title: "30+ UGC & NAAC Universities",
+        title: "Extensive University Range",
         description:
-          "Partnered with Amrita, Manipal University Jaipur, Sikkim Manipal University, GLA, and Yenepoya.",
+          "Links with over 30+ universities including Amrita, Manipal University Jaipur, Sikkim Manipal University, GLA and Yenepoya.",
       },
       {
-        title: "Comprehensive Support & EMI",
+        title: "UGC & NAAC Recognised",
         description:
-          "Full support from programme selection and documents to transparent pricing and EMI.",
+          "We work exclusively with UGC entitled and NAAC accredited universities.",
       },
       {
-        title: "Post-Admission & Attestation Support",
+        title: "Personalized Matching",
         description:
-          "Continued help with LMS access, learning resources, UAE attestation, and placement assistance.",
+          "Universities are identified according to your financial position, lifestyle and career aspirations.",
       },
       {
-        title: "Offices in Kozhikode & Dubai",
+        title: "Comprehensive Support",
         description:
-          "Visit us at HILITE Business Park, Kozhikode or Century Mall, Al Mamzar, Dubai.",
+          "We support you from programme selection through to documentation, costs and admission confirmation.",
+      },
+      {
+        title: "Affordable & EMI Enabled",
+        description:
+          "Transparent pricing (₹89,500–₹2,59,500) and flexible EMI facilities are available.",
+      },
+      {
+        title: "Post Admission Support",
+        description:
+          "Support with your learning portal (LMS), programme resources, UAE attestation and placement assistance.",
+      },
+      {
+        title: "Presence at Two Locations",
+        description:
+          "Based in Kozhikode (HILITE Business Park) and Dubai (Century Mall, Al Mamzar) so you can reach us whenever you need.",
       },
     ],
   },
